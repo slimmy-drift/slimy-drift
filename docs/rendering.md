@@ -5,6 +5,9 @@ uses the same car, paint, camera and stretch of road. The Realistic card
 changes with your choice of renderer. Both looks use the same low-poly
 models.
 
+[Watch Default and Realistic side by side](../README.md#watch-the-trailer) ·
+[Compare rain, snow and lava in 720p](trailer.md#in-a-new-light)
+
 | Default | Realistic with Advanced effects |
 | :---: | :---: |
 | ![Red coupe on the original neon grid](media/default-v011.webp) | ![The same coupe in the city light](media/realistic-v011.webp) |

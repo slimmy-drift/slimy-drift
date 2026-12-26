@@ -1,16 +1,17 @@
 # Watch Slimmy Drift
 
-**[The World’s Worst Road Trip](#road-trip)** · [All 48 new chapter times](#road-trip-chapter-times) · [Watch from the beginning](../README.md#full-trailer) · [Get the game](../README.md#start-playing)
+**[In a New Light](#in-a-new-light)** · [All 18 new chapter times](#graphics-chapter-times) · [Watch from the beginning](../README.md#full-trailer) · [Get the game](../README.md#start-playing)
 
-The **24m 17s** edition keeps the first 367 chapters in their original
-order. The new trip starts at **21:36.67**. Turn on the sound for Bloop’s
-eight chapter themes, from steel pans at the beach to a space station
-with an office chair problem.
+The **25m 29s** film keeps the first 415 chapters in order. The new
+graphics comparison starts at **24:16.67**. To watch just that part,
+[play it in one go](../README.md#watch-the-trailer) or use the three
+720p players below.
 
-[Download the new trailer (900p MP4, 183 MB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Road-Trip-v0.10.0.mp4) ·
-[Download all 415 chapters (900p MP4, 1.51 GB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Trailer-v0.10.0.mp4) ·
-[Media checksums](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/MEDIA-SHA256SUMS.txt)
+[Download In a New Light (1080p60 MP4, 187 MB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.11.0/In-a-New-Light-v0.11.0.mp4) ·
+[Download all 433 chapters (900p MP4, 1.61 GB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.11.0/Trailer-v0.11.0.mp4) ·
+[Media checksums](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.11.0/MEDIA-SHA256SUMS.txt)
 
+[The World’s Worst Road Trip](#road-trip) ·
 [Glow Up](#glow-up) ·
 [Trust Issues](#trust-issues) ·
 [Wrong Way!](#wrong-way) ·
@@ -22,12 +23,85 @@ with an office chair problem.
 [Platforms and controls](#platforms-and-controls) ·
 [Race guide](#race-guide)
 
+## In a New Light
+
+**1m 13s · v0.11.0** &nbsp; [Graphics guide](rendering.md) · [Release notes](releases/v0.11.0.md)
+
+Look for the yellow **Default** and mint **Realistic** labels. We ran
+the same inputs through the game twice and matched each camera move.
+Default uses Compatibility. Realistic uses Forward+ with Advanced effects
+on desktop. The racing shots include the live HUD, the mirror and the
+occasional airborne rival.
+
+### 1 · Midnight Bayshore
+
+**22 seconds.** Watch the red GRT under the Ferris wheel. When the
+lights go green, follow the pack into the rain and look for the glow
+of the taillights on the road.
+
+https://github.com/user-attachments/assets/984fbc79-9610-4a87-997d-1d0d133f3020
+
+### 2 · Sakura to lava
+
+**22 seconds.** Slide through the petals, get down to tire height for a
+look at contact shadows, then head from the lighthouse at Aurora Fjord to
+snow in Fuji Frost and a jump over molten rock.
+
+https://github.com/user-attachments/assets/0d90bc9f-80b0-4701-8e14-7de5088c887e
+
+### 3 · The landing test
+
+**28 seconds.** Jump the gap at Tidepool Bay and take the Chairman GT
+for a spin on Orbital Mistake. At **0:16.8** in this clip, the Graphics
+menu shows how to switch styles and enable Advanced effects on desktop.
+
+https://github.com/user-attachments/assets/f6e23ef0-a502-4411-977a-ad01c1ce59b2
+
+### Graphics chapter times
+
+The middle column follows the uninterrupted trailer. Each of the three
+players above starts its own clock at zero.
+
+| Scene | In a New Light | Complete film |
+| --- | ---: | ---: |
+| In a new light | 0:00.00 | 24:16.67 |
+| One car, two looks | 0:02.80 | 24:19.47 |
+| Race start | 0:08.40 | 24:25.07 |
+| Rain on the paint | 0:14.00 | 24:30.67 |
+| Bayshore in the rain | 0:18.20 | 24:34.87 |
+| Sakura Ridge | 0:22.40 | 24:39.07 |
+| Sliding through the blossoms | 0:25.20 | 24:41.87 |
+| Tires and tarmac | 0:29.40 | 24:46.07 |
+| Aurora Fjord | 0:32.20 | 24:48.87 |
+| Fuji Frost | 0:35.00 | 24:51.67 |
+| Inside the Volcano | 0:39.20 | 24:55.87 |
+| Too hot to park | 0:42.00 | 24:58.67 |
+| Tidepool Bay | 0:44.80 | 25:01.47 |
+| Over the gap | 0:50.40 | 25:07.07 |
+| Orbital Mistake | 0:53.20 | 25:09.87 |
+| Chairman GT goes into orbit | 0:56.00 | 25:12.67 |
+| How to change graphics | 1:01.60 | 25:18.27 |
+| Slimmy Drift v0.11.0 | 1:07.20 | 25:23.87 |
+
+The music brings together four original circuit themes. Listen for
+*Bayside Voltage*, *Petal Rush*, *Northern Lights* and *Lava Rush*.
+Engine pitch and tire noise follow the speed and slip of the car on screen.
+
 <a id="road-trip"></a>
 
 ## The World’s Worst Road Trip
 
+![Bloop and the crew in The World’s Worst Road Trip](media/road-trip-v010.jpg)
+
 **2m 40s · v0.10.0** &nbsp; [Story guide](road-trip.md) · [Race presets](presets.md) ·
 [Download Postcards from Bloop, all eight themes (4m 13s, M4A)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Road-Trip-OST-v0.10.0.m4a)
+
+Bloop’s trip starts at **21:36.67** in the complete film.
+[Jump to its 48 chapters](#road-trip-chapter-times) or watch below.
+
+[Download Road Trip (900p MP4, 183 MB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Road-Trip-v0.10.0.mp4) ·
+[Download the 415-chapter edition (900p MP4, 1.51 GB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Trailer-v0.10.0.mp4) ·
+[v0.10.0 media checksums](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/MEDIA-SHA256SUMS.txt)
 
 ### Bloop’s bargain GPS
 

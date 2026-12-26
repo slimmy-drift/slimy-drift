@@ -1,6 +1,6 @@
 <h1 align="center">
   <a href="#watch-the-trailer">
-    <img src="docs/media/road-trip-v010.jpg" width="100%" alt="Slimmy Drift · The World’s Worst Road Trip · Watch the trailer">
+    <img src="docs/media/in-a-new-light-v011.jpg" width="100%" alt="Slimmy Drift v0.11.0 · In a New Light · Watch Default and Realistic side by side">
   </a>
 </h1>
 
@@ -30,18 +30,32 @@ of mammoths or meet an ambulance coming the other way on a mountain pass.
 
 **60 vehicles · 40 circuits · 80 routes · 22 events · 40 modifiers · 4 players on one desktop · 20 friends online**
 
-**[v0.11.0 · In a new light](docs/releases/v0.11.0.md)**
+## Watch the trailer
 
-See the Ferris wheel light up the water, spot the city in your windows
-and watch the rain change the road. Open **Settings → Graphics** and
-choose **Default** or **Realistic**. You can switch in the middle of a
-race and keep playing with friends on either style.
+**[In a New Light · v0.11.0](docs/releases/v0.11.0.md) · 1m 13s**
+
+Watch the same race in **Default** (yellow) and **Realistic** (mint).
+The cars, steering and camera moves match frame for frame. At **0:14**,
+watch the neon slide across the wet road. At **0:56**, find out how much
+grip an office chair has in space.
+
+https://github.com/user-attachments/assets/66089aa3-cb0a-42ca-846c-2d3a6911102a
+
+[Watch in three 720p clips](docs/trailer.md#in-a-new-light) ·
+[Download the 1080p60 trailer (187 MB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.11.0/In-a-New-Light-v0.11.0.mp4) ·
+[All trailers](#full-trailer)
+
+Choose your look in **Settings → Graphics**. You can switch mid-race
+and play with friends using either style. The trailer shows Realistic
+with **Advanced effects** on desktop.
 
 | Default | Realistic on desktop |
 | :---: | :---: |
 | ![Nassin GRT on the original neon grid](docs/media/default-v011.webp) | ![The same grid with lit glass, a textured road and reflections in the water](docs/media/realistic-v011.webp) |
 
 [Compare the graphics options for your device](docs/rendering.md)
+
+## Previous updates
 
 **[v0.10.2 · Grid & timers](docs/releases/v0.10.2.md)**
 
@@ -62,7 +76,7 @@ You booked two days in Bali. Bloop bought a GPS with a 1.2-star rating.
 There’s a ferry to catch, six bags of ice in the boot and a small problem
 with the directions.
 
-## Watch the trailer
+### Road Trip trailer
 
 **1 · Bloop’s bargain GPS · 44s** &nbsp; [All 48 chapter times](docs/trailer.md#road-trip-chapter-times) · [Earlier trailers](#full-trailer)
 
@@ -95,8 +109,7 @@ https://github.com/user-attachments/assets/1828f261-fcf8-405a-909a-68448d7cc9ee
 
 </details>
 
-[Download the new trailer (2m 40s, 900p MP4, 183 MB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Road-Trip-v0.10.0.mp4) ·
-[Download all 415 chapters (24m 17s, 1.51 GB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Trailer-v0.10.0.mp4) ·
+[Download Road Trip (2m 40s, 900p MP4, 183 MB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Road-Trip-v0.10.0.mp4) ·
 [Download the eight chapter themes (M4A)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Road-Trip-OST-v0.10.0.m4a)
 
 ## Story Mode
@@ -691,9 +704,15 @@ Recordings include driver names and any custom course. Voice stays out.
 ## Full trailer
 
 Start with the first **9m 18s** below. Continue with [Wrong Way!](#wrong-way),
-[Trust Issues](#trust-issues), [Glow Up](#glow-up) and
-[The World’s Worst Road Trip](#watch-the-trailer). The complete film
-keeps all 367 earlier chapters. Bloop’s trip starts at **21:37**.
+[Trust Issues](#trust-issues), [Glow Up](#glow-up),
+[The World’s Worst Road Trip](#road-trip-trailer) and
+[In a New Light](#watch-the-trailer). The **25m 29s** film keeps every
+earlier scene. Bloop’s trip starts at **21:36.67** and the graphics
+comparison starts at **24:16.67**.
+
+[Download all 433 chapters (900p MP4, 1.61 GB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.11.0/Trailer-v0.11.0.mp4) ·
+[Chapter guide](docs/trailer.md) ·
+[Media checksums](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.11.0/MEDIA-SHA256SUMS.txt)
 
 https://github.com/user-attachments/assets/1325e232-c734-4ad5-ac5e-c92becb20707
 
@@ -727,7 +746,6 @@ https://github.com/user-attachments/assets/1325e232-c734-4ad5-ac5e-c92becb20707
 
 **Next up** · [Wrong Way!](docs/trailer.md#wrong-way) ·
 [Watch the earlier chapters in higher resolution](docs/trailer.md#no-insurance) ·
-[Download all 415 chapters (900p MP4, 1.51 GB)](https://github.com/slimmy-drift/slimy-drift/releases/download/v0.10.0/Trailer-v0.10.0.mp4) ·
 [Watch the circuit tour](docs/circuits.md#watch-the-circuit-tour)
 
 <details>
@@ -822,7 +840,7 @@ https://github.com/user-attachments/assets/8c04a785-7816-4720-bea1-8e88dbfff2e4
 ### Glow Up
 
 **Glow Up · v0.9.0** &nbsp; [What’s new](docs/releases/v0.9.0.md) ·
-[Jump to a chapter](docs/trailer.md#glow-up) · [Next up · The World’s Worst Road Trip](#watch-the-trailer)
+[Jump to a chapter](docs/trailer.md#glow-up) · [Next up · The World’s Worst Road Trip](#road-trip-trailer)
 
 **1 · First lap · 41s** &nbsp; The yellow hatchback just found a shortcut.
 
